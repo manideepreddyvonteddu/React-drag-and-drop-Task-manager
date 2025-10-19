@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React-drag-and-drop-Task-manager/static/css/main.91f419c2.css",
+    "main.js": "/React-drag-and-drop-Task-manager/static/js/main.59601070.js",
+    "index.html": "/React-drag-and-drop-Task-manager/index.html",
+    "main.91f419c2.css.map": "/React-drag-and-drop-Task-manager/static/css/main.91f419c2.css.map",
+    "main.59601070.js.map": "/React-drag-and-drop-Task-manager/static/js/main.59601070.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91f419c2.css",
+    "static/js/main.59601070.js"
+  ]
+}
